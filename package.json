@@ -1,10 +1,12 @@
 {
-  "name": "youtube",
-  "private": true,
+  "homepage": "https://Dharunprakash31.github.io/Youtube-Clone",
+  "name": "youtube-website",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
